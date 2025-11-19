@@ -91,7 +91,7 @@ export const menuItems: MenuItem[] = [
     description: 'Moist muffin bursting with fresh blueberries',
     price: 4.25,
     category: 'food',
-    image: '/images/muffin.jpg',
+    image: '/images/blueberry-muffin.jpg',
     ingredients: ['Flour', 'Blueberries', 'Sugar', 'Eggs', 'Butter'],
   },
   {
@@ -100,7 +100,7 @@ export const menuItems: MenuItem[] = [
     description: 'Egg, cheese, and bacon on a toasted English muffin',
     price: 7.50,
     category: 'food',
-    image: '/images/sandwich.jpg',
+    image: '/images/breakfast-sandwich.jpg',
     ingredients: ['English Muffin', 'Egg', 'Cheese', 'Bacon'],
   },
 
@@ -111,7 +111,7 @@ export const menuItems: MenuItem[] = [
     description: 'Fall favorite with pumpkin, cinnamon, and nutmeg',
     price: 6.00,
     category: 'seasonal',
-    image: '/images/psl.jpg',
+    image: '/images/pumpkin-spice-latte.jpg',
     dietary: ['gluten-free'],
     ingredients: ['Espresso', 'Steamed Milk', 'Pumpkin Spice', 'Whipped Cream'],
   },

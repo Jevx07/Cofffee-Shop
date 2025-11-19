@@ -91,12 +91,12 @@ export default function Menu() {
             >
               {/* Image */}
               <div className="relative h-64 bg-gradient-to-br from-coffee-200 to-gold/30 overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="text-coffee-400/30 text-center">
-                    <div className="text-6xl mb-2">☕</div>
-                    <p className="text-sm">{item.name}</p>
-                  </div>
-                </div>
+                <img
+                  src={item.image}
+                  alt={item.name}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-coffee-600/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                 {/* Category Badge */}
                 {item.category === 'seasonal' && (
